@@ -1,0 +1,64 @@
+/*
+Theme Name: Barua Construction
+Version: 0.1.0
+Text Domain: barua-construction
+*/
+*{box-sizing:border-box}
+body{margin:0;color:#143f43;background:#fff;font:1rem/1.6 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.25em}
+a:focus-visible{outline:3px solid #007c89;outline-offset:4px}
+.wrap{width:min(76rem,92%);margin-inline:auto}
+.bar{position:sticky;top:0;z-index:2;background:white;border-bottom:1px solid #deebe8}
+.bar-inner,nav{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.bar-inner{min-height:4.5rem}.bar img{display:block;max-width:25vw;height:auto}
+nav a{padding:.6rem 0;text-decoration:none;font-weight:600}
+.skip:not(:focus){position:absolute;clip-path:inset(100%)}
+section{margin-block:clamp(3rem,7vw,6rem);scroll-margin-top:6rem}
+.hero{margin-top:1.3rem;position:relative;isolation:isolate;overflow:hidden;display:grid;align-items:end;min-height:clamp(30rem,54vw,43rem);border-radius:1.5rem;background:#143f43;color:white}
+.hero img,.hero:after{position:absolute;inset:0;width:100%;height:100%;z-index:-1;object-fit:cover}
+.hero:after{content:"";background:linear-gradient(70deg,#101f20e8,transparent)}
+.hero-copy,.promise{padding:clamp(1.4rem,5vw,4rem)}
+.hero p,.promise p{max-width:39rem}
+h1,h2,h3,dd{line-height:1.08;letter-spacing:-.04em;margin:.35em 0}
+h1{font-size:clamp(2.65rem,6vw,5rem);max-width:16ch}
+h2{font-size:clamp(2rem,4vw,3.5rem);max-width:24ch}
+h3{font-size:1.6rem}
+small{font-weight:700;letter-spacing:.075em;text-transform:uppercase}
+.button{display:inline-block;background:#14645d;color:white;padding:.75rem 1.35rem;border-radius:.85rem;text-decoration:none;font-weight:650}
+.light{background:white;color:#143f43}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:2rem}
+.card{border:1px solid #d6e5e1;border-radius:1.2rem;overflow:hidden;text-decoration:none}
+.card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.card div{padding:1.25rem}.card p{margin:.5rem 0}
+.promise,footer{background:#eff7f5}.promise{border-radius:1.5rem}
+dl div{border-top:1px solid #aaccc4;padding-top:1rem}dd{font-size:2.6rem;font-weight:700;margin-left:0}
+footer{padding:3rem 0;overflow-wrap:anywhere}
+.portfolio-filters{justify-content:flex-start;flex-wrap:wrap;gap:.5rem}
+.portfolio-filters a{padding:.6rem 1rem;border:1px solid #c4d9d5;border-radius:1rem}
+.portfolio-filters a[aria-current]{background:#143f43;color:white}
+.journal{overflow-wrap:anywhere}.journal .card img{height:auto}.journal .pagination{margin-top:2rem}
+.article-body{max-width:46rem;margin:clamp(2rem,6vw,5rem) auto;line-height:1.75}
+.article-body img,.article-body video{max-width:100%;height:auto}.article-body figure{margin-inline:0}
+.article-body pre,.article-body .wp-block-table{overflow-x:auto}
+.foot-grid,.categories,.discovery{display:grid;gap:1.25rem}
+.foot-grid{grid-template-columns:1fr .65fr 1.15fr}
+.foot-grid h2{font-size:1.2rem}.foot-grid ul{list-style:none;padding:0}.foot-grid li{margin:.45rem 0}
+.foot-grid img{border-radius:.7rem}.foot-grid address{font-style:normal}.foot-grid b,.tile strong,.discovery small{display:block}
+.foot-base{border-top:1px solid #c4d9d5;padding-top:1rem;margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap}
+.categories{grid-template-columns:repeat(4,minmax(0,1fr))}
+.tile,.discovery a{border:1px solid #d6e5e1;border-radius:1rem;padding:1rem;text-decoration:none;background:white}
+.tile strong{margin:.25rem 0}.discovery{position:relative;background:white;border-radius:1rem;padding:.6rem;box-shadow:0 8px 28px #143f431a;grid-template-columns:repeat(3,minmax(0,1fr));max-width:56rem;margin:-2rem auto 0}.hero{margin-bottom:0}
+.stat-detail{font-size:.95rem;letter-spacing:normal;font-weight:400;line-height:1.5}
+@media(max-width:760px){.foot-grid,.discovery{grid-template-columns:1fr}.discovery{margin:1rem 0}.categories{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.hero:after{background:linear-gradient(0deg,#102323ed,transparent 95%)}nav{gap:.7rem;font-size:.88rem}}
+.about-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:1.25rem}
+.about .portrait{display:block;width:100%;height:clamp(18rem,35vw,26rem);object-fit:contain;background:#eff7f5;margin-bottom:1rem}
+.about p{max-width:70ch}.timeline{padding-left:1.5rem}.timeline li{padding:1rem 0;border-bottom:1px solid #aaccc4}
+.journal-mast{border-bottom:2px solid #143f43;padding:clamp(2rem,6vw,5rem) 0 2rem}.journal-mast p{max-width:53ch}
+.journal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1.5rem}
+.journal-card{overflow:hidden;border-radius:1rem;background:#eff7f5}.journal-card img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+.lead-story{grid-column:1/-1;background:#143f43;color:white}.story-copy{padding:clamp(1.4rem,3vw,3rem);align-self:center}
+.story-copy time{display:block;font-size:.9rem;margin-top:.7rem}.story-copy h2{font-size:clamp(1.6rem,3vw,3rem)}.story-copy a{font-weight:700}
+.article-deck{font-size:1.25rem;color:#395e60}.article-body h2{font-size:clamp(1.6rem,3vw,2.25rem);margin-top:1.6em}
+.article-body>.wp-post-image{border-radius:1rem;width:100%}.article-end{display:grid;gap:.4rem;padding:1.5rem;margin-top:3rem}
+@media(min-width:760px){.lead-story:has(img){display:grid;grid-template-columns:1.15fr 1fr}.lead-story img{height:100%}}
