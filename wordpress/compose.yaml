@@ -1,4 +1,8 @@
 services:
+  mail:
+    image: axllent/mailpit:v1.22
+    ports:
+      - "127.0.0.1:8025:8025"
   db:
     image: mariadb:11.4
     environment:
@@ -28,6 +32,7 @@ services:
     volumes:
       - web:/var/www/html
       - ./wp-content/themes/barua-construction:/var/www/html/wp-content/themes/barua-construction:ro
+      - ./preview-mail.php:/var/www/html/wp-content/mu-plugins/preview-mail.php:ro
 volumes:
   web:
   db:

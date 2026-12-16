@@ -1,3 +1,4 @@
+<?php $office = require __DIR__ . '/content/office.php'; ?>
 <footer><div class="wrap">
 <div class="foot-grid">
   <div><img width="165" loading="lazy" src="<?php echo esc_url(barua_image('barua-logo.jpg')); ?>" alt="Barua Constructions">
@@ -11,10 +12,10 @@
     <li><a href="<?php echo esc_url(barua_page($path)); ?>"><?php echo esc_html($name); ?></a></li>
     <?php endforeach; ?></ul></div>
   <div><h2>Visit or contact us</h2><address>
-    <p><b>Call us</b><a href="tel:+919101028103">+91 91010 28103</a></p>
-    <p><b>Email us</b><a href="mailto:baruaconstructions@gmail.com">baruaconstructions@gmail.com</a></p>
-    <p><b>Office address</b>H No. 1, Mother Teresa Road, Gitali Path, Gitanagar, Noonmati, Kamrup, GMC, Assam 781020, India</p>
-  </address><p><b>Office hours</b>Monday - Saturday, 9:30 AM - 6:30 PM</p></div>
+    <p><b>Call us</b><a href="tel:<?php echo esc_attr($office['tel']); ?>"><?php echo esc_html($office['phone']); ?></a></p>
+    <p><b>Email us</b><a href="mailto:<?php echo esc_attr($office['email']); ?>"><?php echo esc_html($office['email']); ?></a></p>
+    <p><b>Office address</b><?php echo esc_html($office['address']); ?></p>
+  </address><p><b>Office hours</b><?php echo esc_html($office['hours']); ?></p></div>
 </div>
 <div class="foot-base"><span>&copy; <?php echo esc_html(wp_date('Y')); ?> Barua Construction. All rights reserved.</span>
 <?php if (get_privacy_policy_url()) : ?><a href="<?php echo esc_url(get_privacy_policy_url()); ?>">Privacy</a><?php endif; ?>

@@ -17,7 +17,7 @@ if ( ! is_blog_installed() ) {
 update_option('siteurl', 'http://127.0.0.1:8084');
 update_option('home', 'http://127.0.0.1:8084');
 switch_theme('barua-construction');
-foreach ( array('about'=>'About Us', 'home'=>'Home', 'blog'=>'Blog', 'projects'=>'Projects') as $slug=>$title ) {
+foreach ( array('about'=>'About Us', 'home'=>'Home', 'blog'=>'Blog', 'projects'=>'Projects', 'contact'=>'Contact') as $slug=>$title ) {
     $page = get_page_by_path($slug);
     $id = $page ? $page->ID : wp_insert_post(array('post_type'=>'page', 'post_status'=>'publish', 'post_name'=>$slug, 'post_title'=>$title), true);
     if ( is_wp_error($id) ) {
@@ -27,6 +27,10 @@ foreach ( array('about'=>'About Us', 'home'=>'Home', 'blog'=>'Blog', 'projects'=
     $pages[$slug] = $id;
 }
 update_option('show_on_front', 'page');
+if (!get_page_by_path('projects/shri-bishnu')) {
+    $id = wp_insert_post(array('post_type'=>'page', 'post_status'=>'publish', 'post_parent'=>$pages['projects'], 'post_name'=>'shri-bishnu', 'post_title'=>'Shri Bishnu'), true);
+    if (is_wp_error($id)) { fwrite(STDERR, $id->get_error_message()); exit(1); }
+}
 update_option('page_on_front', $pages['home']);
 update_option('page_for_posts', $pages['blog']);
 $wp_rewrite->set_permalink_structure('/blog/%postname%/');
